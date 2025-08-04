@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CoolHeads - Upscale Salon with Great Prices</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header__content">
+                <div class="header__logo">
+                    <h1>CoolHeads</h1>
+                </div>
+                
+                <nav class="header__nav" id="mainNav">
+                    <ul class="nav__list">
+                        <li><a href="#home" class="nav__link active">Home</a></li>
+                        <li><a href="#services" class="nav__link">Services</a></li>
+                        <li><a href="#locations" class="nav__link">Locations</a></li>
+                        <li><a href="#about" class="nav__link">About</a></li>
+                        <li><a href="#contact" class="nav__link">Contact</a></li>
+                    </ul>
+                </nav>
+                
+                <div class="header__actions">
+                    <div class="location-selector">
+                        <button class="location-selector__btn" id="locationBtn">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Find Location</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="location-dropdown" id="locationDropdown">
+                            <div class="location-search">
+                                <input type="text" placeholder="Search locations..." id="locationSearch">
+                                <i class="fas fa-search"></i>
+                            </div>
+                            <div class="location-list" id="locationList">
+                                <!-- Locations will be populated by JavaScript -->
+                            </div>
+                        </div>
+                    </div>
+                    <button class="btn btn--primary book-now-btn" id="bookNowBtn">Book Now</button>
+                </div>
+                
+                <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu-overlay" id="mobileMenuOverlay">
+        <nav class="mobile-nav">
+            <ul class="mobile-nav__list">
+                <li><a href="#home" class="mobile-nav__link">Home</a></li>
+                <li><a href="#services" class="mobile-nav__link">Services</a></li>
+                <li><a href="#locations" class="mobile-nav__link">Locations</a></li>
+                <li><a href="#about" class="mobile-nav__link">About</a></li>
+                <li><a href="#contact" class="mobile-nav__link">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <!-- Main Content -->
+    <main class="main">
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero__background"></div>
+            <div class="container">
+                <div class="hero__content">
+                    <h1 class="hero__title">Upscale Salon with Great Prices</h1>
+                    <p class="hero__subtitle">Experience premium grooming services at CoolHeads - where quality meets affordability</p>
+                    <div class="hero__actions">
+                        <button class="btn btn--primary btn--lg hero__cta">Book Appointment</button>
+                        <button class="btn btn--outline btn--lg hero__secondary">View Services</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about" id="about">
+            <div class="container">
+                <div class="about__content">
+                    <div class="about__text">
+                        <h2 class="section-title">Over 10 Years of Excellence</h2>
+                        <p class="about__description">
+                            CoolHeads is a full service barbershop offering haircuts for men and boys, shaving, coloring, waxing, and combo services at discounted prices. Our experienced professionals deliver premium grooming experiences with a commitment to quality and customer satisfaction.
+                        </p>
+                        <div class="about__highlights">
+                            <div class="highlight">
+                                <i class="fas fa-scissors"></i>
+                                <span>Full Service Barbershop</span>
+                            </div>
+                            <div class="highlight">
+                                <i class="fas fa-medal"></i>
+                                <span>10+ Years Experience</span>
+                            </div>
+                            <div class="highlight">
+                                <i class="fas fa-dollar-sign"></i>
+                                <span>Up to 42% Club Savings</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about__image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-cut"></i>
+                            <span>Professional Barbershop</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Preview Section -->
+        <section class="services-preview" id="services">
+            <div class="container">
+                <h2 class="section-title text-center">Our Services</h2>
+                <p class="section-subtitle text-center">Premium grooming services tailored to your needs</p>
+                
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-card__icon">
+                            <i class="fas fa-cut"></i>
+                        </div>
+                        <h3 class="service-card__title">Classic Haircut</h3>
+                        <p class="service-card__duration">45 min</p>
+                        <p class="service-card__price">$53</p>
+                        <p class="service-card__description">Classic style haircut with half guard and up on the sides</p>
+                    </div>
+                    
+                    <div class="service-card">
+                        <div class="service-card__icon">
+                            <i class="fas fa-razor"></i>
+                        </div>
+                        <h3 class="service-card__title">Skin/Bald Fade</h3>
+                        <p class="service-card__duration">45 min</p>
+                        <p class="service-card__price">$58</p>
+                        <p class="service-card__description">Modern style haircut with zero guard and blade finish</p>
+                    </div>
+                    
+                    <div class="service-card featured">
+                        <div class="service-card__badge">Most Popular</div>
+                        <div class="service-card__icon">
+                            <i class="fas fa-crown"></i>
+                        </div>
+                        <h3 class="service-card__title">Executive Package</h3>
+                        <p class="service-card__duration">1 hr 15 min</p>
+                        <p class="service-card__price">$115</p>
+                        <p class="service-card__description">Complete grooming experience including haircut, hot towel shave, and styling</p>
+                    </div>
+                    
+                    <div class="service-card">
+                        <div class="service-card__icon">
+                            <i class="fas fa-spray-can"></i>
+                        </div>
+                        <h3 class="service-card__title">Royal Shave</h3>
+                        <p class="service-card__duration">45 min</p>
+                        <p class="service-card__price">$45</p>
+                        <p class="service-card__description">Traditional razor shave with hot towel and lather</p>
+                    </div>
+                    
+                    <div class="service-card">
+                        <div class="service-card__icon">
+                            <i class="fas fa-user-tie"></i>
+                        </div>
+                        <h3 class="service-card__title">Regular Beard Trim</h3>
+                        <p class="service-card__duration">30 min</p>
+                        <p class="service-card__price">$32</p>
+                        <p class="service-card__description">Professional beard trimming and shaping</p>
+                    </div>
+                    
+                    <div class="service-card">
+                        <div class="service-card__icon">
+                            <i class="fas fa-child"></i>
+                        </div>
+                        <h3 class="service-card__title">Spot Junior</h3>
+                        <p class="service-card__duration">45 min</p>
+                        <p class="service-card__price">$45</p>
+                        <p class="service-card__description">Any style haircut for children aged 5-12 years</p>
+                    </div>
+                </div>
+                
+                <div class="text-center">
+                    <button class="btn btn--outline btn--lg">View All Services</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Team Section -->
+        <section class="team">
+            <div class="container">
+                <h2 class="section-title text-center">Meet Our Professionals</h2>
+                <p class="section-subtitle text-center">Experienced barbers dedicated to your style</p>
+                
+                <div class="team-grid">
+                    <div class="team-member">
+                        <div class="team-member__avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <h3 class="team-member__name">Allan A.</h3>
+                        <p class="team-member__status status status--success">Available Today</p>
+                        <div class="team-member__specialties">
+                            <span class="specialty-tag">Classic Cuts</span>
+                            <span class="specialty-tag">Fades</span>
+                        </div>
+                    </div>
+                    
+                    <div class="team-member">
+                        <div class="team-member__avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <h3 class="team-member__name">Idiel C.</h3>
+                        <p class="team-member__status status status--success">Available Today</p>
+                        <div class="team-member__specialties">
+                            <span class="specialty-tag">Beard Styling</span>
+                            <span class="specialty-tag">Royal Shave</span>
+                        </div>
+                    </div>
+                    
+                    <div class="team-member">
+                        <div class="team-member__avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <h3 class="team-member__name">Marcos C.</h3>
+                        <p class="team-member__status status status--success">Available Today</p>
+                        <div class="team-member__specialties">
+                            <span class="specialty-tag">Executive Package</span>
+                            <span class="specialty-tag">Color Services</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Locations Section -->
+        <section class="locations" id="locations">
+            <div class="container">
+                <h2 class="section-title text-center">Our Locations</h2>
+                <p class="section-subtitle text-center">Find a CoolHeads location near you</p>
+                
+                <div class="locations-controls">
+                    <div class="locations-search">
+                        <input type="text" placeholder="Search by city or zip code..." id="locationsSearchInput">
+                        <i class="fas fa-search"></i>
+                    </div>
+                </div>
+                
+                <div class="locations-grid" id="locationsGrid">
+                    <!-- Locations will be populated by JavaScript -->
+                </div>
+                
+                <div class="text-center">
+                    <button class="btn btn--outline">View All Locations</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact" id="contact">
+            <div class="container">
+                <div class="contact__content">
+                    <div class="contact__info">
+                        <h2 class="section-title">Get in Touch</h2>
+                        <p class="contact__description">Ready to experience the CoolHeads difference? Book your appointment today or reach out with any questions.</p>
+                        
+                        <div class="contact__details">
+                            <div class="contact__item">
+                                <i class="fas fa-phone"></i>
+                                <span>Call us at any location</span>
+                            </div>
+                            <div class="contact__item">
+                                <i class="fas fa-clock"></i>
+                                <span>Open 7 days a week</span>
+                            </div>
+                            <div class="contact__item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Multiple locations across Texas</span>
+                            </div>
+                        </div>
+                        
+                        <div class="social-links">
+                            <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-yelp"></i></a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact__form">
+                        <form class="form" id="contactForm">
+                            <div class="form-group">
+                                <label class="form-label" for="name">Name</label>
+                                <input type="text" class="form-control" id="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="email">Email</label>
+                                <input type="email" class="form-control" id="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="phone">Phone</label>
+                                <input type="tel" class="form-control" id="phone">
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="message">Message</label>
+                                <textarea class="form-control" id="message" rows="4" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn--primary btn--full-width">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__brand">
+                    <h3>CoolHeads</h3>
+                    <p>Upscale salon with great prices</p>
+                </div>
+                <div class="footer__links">
+                    <div class="footer__column">
+                        <h4>Services</h4>
+                        <ul>
+                            <li><a href="#">Haircuts</a></li>
+                            <li><a href="#">Shaving</a></li>
+                            <li><a href="#">Coloring</a></li>
+                            <li><a href="#">Waxing</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer__column">
+                        <h4>Company</h4>
+                        <ul>
+                            <li><a href="#">About Us</a></li>
+                            <li><a href="#">Careers</a></li>
+                            <li><a href="#">Club Membership</a></li>
+                            <li><a href="#">Gift Cards</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer__column">
+                        <h4>Support</h4>
+                        <ul>
+                            <li><a href="#">Contact Us</a></li>
+                            <li><a href="#">FAQ</a></li>
+                            <li><a href="#">Privacy Policy</a></li>
+                            <li><a href="#">Terms of Service</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>&copy; 2025 CoolHeads. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Booking Modal -->
+    <div class="modal hidden" id="bookingModal">
+        <div class="modal__overlay">
+            <div class="modal__content">
+                <div class="modal__header">
+                    <h2>Book Your Appointment</h2>
+                    <button class="modal__close" id="closeBookingModal">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+                <div class="modal__body">
+                    <div class="booking-steps">
+                        <div class="booking-step active" data-step="1">
+                            <div class="step-number">1</div>
+                            <span>Service</span>
+                        </div>
+                        <div class="booking-step" data-step="2">
+                            <div class="step-number">2</div>
+                            <span>Professional</span>
+                        </div>
+                        <div class="booking-step" data-step="3">
+                            <div class="step-number">3</div>
+                            <span>Date & Time</span>
+                        </div>
+                        <div class="booking-step" data-step="4">
+                            <div class="step-number">4</div>
+                            <span>Details</span>
+                        </div>
+                    </div>
+                    
+                    <div class="booking-content" id="bookingContent">
+                        <!-- Booking steps content will be populated by JavaScript -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
